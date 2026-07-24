@@ -1,4 +1,4 @@
-# 김현석 · Frontend / App Developer (3년차)
+# 김현석 · Frontend / App Developer (4년차)
 
 ---
 
@@ -42,17 +42,6 @@
   - 예약 플로우 설계 및 화면 구성
   - 상태 관리(Riverpod) 기반 구조 설계
   - 실제 사용자 기준 예외 상황 처리
-
----
-
-### Windows / Utility
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-
-**경험**
-- 런처 형태의 Windows 유틸리티 애플리케이션 개발
-- 프로그램 실행 및 관리 목적의 간단한 데스크톱 앱 구현
-
 ---
 
 ## Development Style
