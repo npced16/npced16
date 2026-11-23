@@ -1,57 +1,40 @@
-# 김현석 · Frontend / App Developer (4년차)
+# 👋 안녕하세요! 김현석입니다.
 
----
+3년차 프론트엔드 개발자로 다양한 플랫폼에서 사용자 경험을 개선하는 것을 좋아합니다.
 
-## Experience Summary
+## 🛠️ 기술 스택
 
-- 웹 / 앱 **신규 서비스 및 기능 개발 경험**
-- Vue **2 → Vue 3 마이그레이션**
-- 자사 **재고 관리 웹 서비스 신규 개발**
-- **Vue 3 + Electron** 기반 사내용 데스크톱 앱 개발
-- **Flutter 예약 앱 신규 개발**
-- **MongoDB 기반 API 설계 및 구현**
+### Frontend
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Mobile
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge\&logo=android\&logoColor=white)
+![Android (XML)](https://img.shields.io/badge/Android%20\(XML\)-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
 
----
 
-## Tech Stack
+## 📊 GitHub 통계
 
-### Web / Frontend
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-**경험**
-- 자사 재고 관리 웹 서비스 **신규 개발**
-  - 데이터 관리 및 조회 중심의 내부 운영 서비스
-  - 화면 구조 설계부터 기능 구현까지 담당
-- Vue 2 → Vue 3 마이그레이션
-  - 기존 코드 분석 후 점진적 전환
-  - 컴포넌트 구조 개선 및 정리
-- Vue 3 + Electron 기반 데스크톱 앱 개발
-  - 웹 기술 기반 PC 앱 구성
-  - 사내 사용 목적의 기능 개발
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=npced16&show_icons=true&theme=radical"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=npced16&layout=compact&theme=radical"/>
+</p>
 
----
+## 📫 연락처
 
-### Mobile (Cross-platform)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Riverpod](https://img.shields.io/badge/Riverpod-4A7BD0?style=flat&logo=flutter&logoColor=white)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khsms16@naver.com)khsms16@naver.com
 
-**경험**
-- Flutter 기반 예약 앱 **신규 개발**
-  - 예약 플로우 설계 및 화면 구성
-  - 상태 관리(Riverpod) 기반 구조 설계
-  - 실제 사용자 기준 예외 상황 처리
----
+## 💼 관심 분야
 
-## Development Style
-
-- 신규 개발 시 전체 구조를 먼저 설계
-- 운영 단계에서 발생하는 이슈를 고려한 구현
-- 빠른 구현보다 **나중에 문제없는 코드**를 선호
-
----
-
-## Contact
-
-📧 khsms16@naver.com
+- 크로스플랫폼 모바일 앱 개발
+- 🌐 반응형 웹 애플리케이션
+- 🎨 사용자 인터페이스 & 사용자 경험
+- 📈 성능 최적화
+- 🧪 새로운 기술 학습 및 적용
