@@ -17,24 +17,6 @@
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
 
-
-## 📊 GitHub 통계
-
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=npced16&show_icons=true&theme=radical"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=npced16&layout=compact&theme=radical"/>
-</p>
-
 ## 📫 연락처
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khsms16@naver.com)khsms16@naver.com
-
-## 💼 관심 분야
-
-- 크로스플랫폼 모바일 앱 개발
-- 🌐 반응형 웹 애플리케이션
-- 🎨 사용자 인터페이스 & 사용자 경험
-- 📈 성능 최적화
-- 🧪 새로운 기술 학습 및 적용
